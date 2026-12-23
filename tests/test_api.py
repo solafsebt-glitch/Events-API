@@ -1,8 +1,5 @@
 import requests
-
-import os
-
-BASE_URL = os.getenv("API_BASE_URL", "http://localhost:5000")
+from conftest import BASE_URL
 
 def _create_event(headers=None, is_public=True):
     payload = {
